@@ -5,4 +5,11 @@
 
 `UriComponentBuilder` -> `UriComponents`
 
+```java
+UriComponents uriComponents = UriComponentsBuilder
+                .fromUriString("http://apis.data.go.kr/1360000/FcstZoneInfoService/getFcstZoneCd?pageNo=1&numOfRows=10&dataType=JSON&serviceKey=[SERVICE_KEY]")
+                .build();
+        uriComponents.encode();
+```
+
 참고 : https://blog.naver.com/PostView.naver?blogId=aservmz&logNo=222322019981&parentCategoryNo=&categoryNo=&viewDate=&isShowPopularPosts=false&from=postView
